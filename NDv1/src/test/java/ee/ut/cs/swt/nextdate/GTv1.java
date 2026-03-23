@@ -141,8 +141,8 @@ public class GTv1 {
 	@Test(timeout = 4000)
 	public void testCreatesNextDate12() throws Throwable {
 	    NextDate nextDate0 = new NextDate(5, 5, 5);
-	    String string0 = nextDate0.run(5, 5, 1965);
-	    assertEquals("5/6/1965", string0);
+	    String string0 = nextDate0.run(5, 5, 1837);
+	    assertEquals("5/6/1837", string0);
 	}
 
 	@Test(timeout = 4000)
